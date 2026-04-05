@@ -1,0 +1,181 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Cookes Pet Supplies — Barnsley, South Yorkshire</title>
+<link href="https://fonts.googleapis.com/css2?family=Raleway:wght@300;400;700;800;900&family=Lora:ital,wght@0,400;1,400&display=swap" rel="stylesheet">
+<style>
+:root{--bg:#F2F8FF;--dark:#060E18;--blue:#0A4A8A;--blue-l:#1A6AB0;--orange:#D06818;--orange-l:#F08838;--teal:#0A8878;--cream:#F0EEE8;--text:#060E18;--muted:#4A6880;--white:#F8FCFF}
+*{margin:0;padding:0;box-sizing:border-box}html{scroll-behavior:smooth}
+body{font-family:'Raleway',sans-serif;background:var(--bg);color:var(--text);overflow-x:hidden}
+nav{position:fixed;top:0;width:100%;z-index:200;padding:1rem 5rem;display:flex;justify-content:space-between;align-items:center;background:rgba(242,248,255,.97);backdrop-filter:blur(14px);border-bottom:3px solid var(--blue)}
+.logo{font-family:'Raleway',sans-serif;font-size:1.1rem;font-weight:900;color:var(--blue);letter-spacing:-1px}
+.logo span{color:var(--orange)}
+.nav-links{display:flex;gap:2.5rem;list-style:none}
+.nav-links a{text-decoration:none;color:var(--muted);font-size:.82rem;font-weight:600;transition:color .2s}
+.nav-links a:hover{color:var(--blue)}
+.nav-btn{background:var(--blue);color:white;padding:.65rem 1.8rem;text-decoration:none;font-size:.8rem;font-weight:800;transition:all .25s;box-shadow:0 4px 12px rgba(10,74,138,.3)}
+.nav-btn:hover{background:var(--dark);transform:translateY(-2px)}
+.hero{min-height:100vh;padding-top:72px;display:flex;overflow:hidden}
+.hero-main{flex:1;background:var(--blue);padding:8rem 5rem 5rem;display:flex;flex-direction:column;justify-content:center;position:relative;overflow:hidden}
+.hero-main::before{content:'';position:absolute;inset:0;background:radial-gradient(ellipse at 80% 20%,rgba(208,104,24,.25),transparent 50%),radial-gradient(ellipse at 10% 80%,rgba(10,136,120,.15),transparent 50%)}
+.h-badge{position:relative;display:inline-flex;align-items:center;gap:.5rem;background:rgba(255,255,255,.1);border:1px solid rgba(255,255,255,.2);border-radius:4px;padding:.45rem 1.2rem;font-size:.7rem;color:rgba(255,255,255,.8);font-weight:800;letter-spacing:1px;margin-bottom:2.5rem;width:fit-content;animation:fadeUp .8s ease both}
+.hero h1{position:relative;font-family:'Raleway',sans-serif;font-weight:900;font-size:clamp(2.5rem,5.5vw,5rem);letter-spacing:-3px;color:white;line-height:.95;margin-bottom:1rem;animation:fadeUp .8s ease both .1s}
+.hero h1 span{color:var(--orange-l);display:block;font-weight:300;font-size:.55em;letter-spacing:0px;font-family:'Lora',serif;font-style:italic}
+.hero p{position:relative;font-size:.97rem;color:rgba(255,255,255,.6);line-height:1.9;max-width:450px;margin-bottom:3rem;font-weight:300;animation:fadeUp .8s ease both .3s}
+.hero-btns{position:relative;display:flex;gap:1rem;flex-wrap:wrap;animation:fadeUp .8s ease both .4s}
+.btn-o{background:var(--orange);color:white;padding:1rem 2.5rem;text-decoration:none;font-weight:800;font-size:.9rem;transition:all .3s;box-shadow:0 8px 24px rgba(208,104,24,.35)}
+.btn-o:hover{background:var(--orange-l);transform:translateY(-3px)}
+.btn-gw{border:1px solid rgba(255,255,255,.25);color:rgba(255,255,255,.8);padding:1rem 2.5rem;text-decoration:none;font-weight:300;font-size:.9rem;transition:all .3s}
+.btn-gw:hover{background:rgba(255,255,255,.07)}
+.hero-side{width:340px;background:var(--cream);display:flex;flex-direction:column;justify-content:center;padding:4rem 2.5rem;gap:1rem}
+.hs{background:white;padding:1.4rem;border-bottom:3px solid transparent;transition:all .3s;box-shadow:0 4px 14px rgba(0,0,0,.05)}
+.hs:hover{border-color:var(--blue)}
+.hs-l{font-size:.65rem;color:var(--muted);text-transform:uppercase;letter-spacing:2px;font-weight:700}
+.hs-v{color:var(--dark);font-size:.92rem;font-weight:800;margin-top:.2rem;letter-spacing:-0.5px}
+.hs-v strong{color:var(--blue)}
+.hs-blue{background:var(--blue);border-bottom-color:transparent}
+.hs-blue .hs-l{color:rgba(255,255,255,.45)}
+.hs-blue .hs-v{color:white;font-family:'Lora',serif;font-style:italic;font-size:1.4rem;font-weight:400}
+.strip{background:var(--orange);padding:.9rem 5rem;display:flex;justify-content:space-around;flex-wrap:wrap;gap:1rem}
+.si{color:white;font-size:.82rem;font-weight:700;display:flex;align-items:center;gap:.5rem}
+.about{padding:9rem 6rem;display:grid;grid-template-columns:1fr 1fr;gap:7rem;align-items:center;background:var(--white)}
+.sl{font-size:.62rem;letter-spacing:4px;text-transform:uppercase;color:var(--orange);font-weight:800;margin-bottom:1rem;display:block}
+.sh{font-family:'Raleway',sans-serif;font-weight:900;font-size:clamp(2.5rem,4vw,3.5rem);color:var(--dark);line-height:.95;letter-spacing:-2px;margin-bottom:1.5rem}
+.sh span{color:var(--blue)}
+.about p{color:var(--muted);line-height:1.95;margin-bottom:1rem;font-weight:300}
+.feats{display:grid;grid-template-columns:1fr 1fr;gap:1rem;margin-top:1.5rem}
+.feat{background:var(--bg);padding:1.3rem;border-bottom:3px solid transparent;transition:all .3s}
+.feat:hover{border-color:var(--blue)}
+.feat-i{font-size:1.5rem;margin-bottom:.5rem;display:block}
+.feat-t{font-weight:800;font-size:.85rem;color:var(--dark);margin-bottom:.2rem;letter-spacing:-0.5px}
+.feat-d{font-size:.78rem;color:var(--muted);font-weight:300;line-height:1.5}
+.qcard{background:var(--dark);padding:3rem}
+.qct{font-size:.62rem;letter-spacing:3px;text-transform:uppercase;color:rgba(255,255,255,.3);margin-bottom:1.2rem;display:block}
+.qcs{color:var(--orange-l);margin-bottom:.8rem}
+.qqq{font-family:'Lora',serif;font-style:italic;color:rgba(255,255,255,.75);line-height:1.7;margin-bottom:1rem;font-size:1.05rem}
+.qqa{color:rgba(255,255,255,.35);font-size:.75rem}
+.svc{padding:9rem 6rem;background:var(--bg)}
+.s-head{text-align:center;margin-bottom:5rem}
+.s-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:1.5rem}
+.sg{background:white;padding:2.5rem;text-align:center;border-top:4px solid transparent;transition:all .3s;box-shadow:0 4px 14px rgba(0,0,0,.04)}
+.sg:hover{border-color:var(--blue);transform:translateY(-6px);box-shadow:0 20px 50px rgba(10,74,138,.08)}
+.sg-i{font-size:2.5rem;margin-bottom:1rem;display:block}
+.sg h3{font-family:'Raleway',sans-serif;font-weight:800;font-size:1.1rem;color:var(--dark);margin-bottom:.5rem;letter-spacing:-1px}
+.sg p{color:var(--muted);font-size:.85rem;line-height:1.7;font-weight:300}
+.contact{padding:9rem 6rem;background:var(--blue);display:grid;grid-template-columns:1fr 1fr;gap:7rem}
+.contact h2{font-family:'Raleway',sans-serif;font-weight:900;font-size:clamp(2.5rem,4vw,3.5rem);color:white;letter-spacing:-2px;line-height:.95;margin-bottom:1rem}
+.contact>div>p{color:rgba(255,255,255,.65);line-height:1.9;margin-bottom:2rem;font-weight:300}
+.cl{display:flex;flex-direction:column;gap:1rem}
+.ci{display:flex;align-items:center;gap:1rem;background:rgba(255,255,255,.1);border:1px solid rgba(255,255,255,.15);padding:1.3rem 1.8rem;transition:all .25s}
+.ci:hover{background:rgba(255,255,255,.18);transform:translateX(4px)}
+.ci-i{width:44px;height:44px;background:rgba(255,255,255,.15);display:flex;align-items:center;justify-content:center;color:white;font-size:1.1rem;flex-shrink:0}
+.ci-l{font-size:.62rem;color:rgba(255,255,255,.45);text-transform:uppercase;letter-spacing:1.5px;font-weight:700}
+.ci-v{color:white;font-size:.9rem;margin-top:.2rem;font-weight:700}
+.hcard{background:rgba(0,0,0,.25);padding:3rem}
+.hcard h3{font-family:'Raleway',sans-serif;font-weight:900;font-size:1rem;letter-spacing:1px;text-transform:uppercase;color:var(--orange-l);margin-bottom:2rem}
+.hr{display:flex;justify-content:space-between;padding:.9rem 0;border-bottom:1px solid rgba(255,255,255,.08);font-size:.88rem}
+.hr:last-of-type{border:none}
+.hd{color:rgba(255,255,255,.4)}
+.ht{color:var(--orange-l);font-weight:700}
+.cb{display:block;text-align:center;background:var(--orange);color:white;padding:1.1rem;text-decoration:none;font-weight:800;font-size:.9rem;margin-top:2rem;transition:all .3s;box-shadow:0 8px 24px rgba(208,104,24,.3)}
+.cb:hover{background:var(--orange-l);transform:translateY(-2px)}
+footer{background:var(--dark);border-top:3px solid var(--orange);padding:2.5rem 6rem;display:flex;justify-content:space-between;align-items:center}
+.fl{font-family:'Raleway',sans-serif;font-weight:900;font-size:1.1rem;color:white;letter-spacing:-1px}
+.fl span{color:var(--orange-l)}
+.fc{color:rgba(255,255,255,.3);font-size:.75rem}
+.fls{display:flex;gap:2rem}
+.fls a{color:rgba(255,255,255,.35);text-decoration:none;font-size:.75rem;transition:color .2s}
+.fls a:hover{color:var(--orange-l)}
+@keyframes fadeUp{from{opacity:0;transform:translateY(28px)}to{opacity:1;transform:translateY(0)}}
+@media(max-width:960px){nav{padding:1rem 1.5rem}.nav-links{display:none}.hero{flex-direction:column}.hero-side{display:none}.hero-main{padding:5rem 1.5rem 4rem}.strip{padding:1.5rem}.about,.contact{grid-template-columns:1fr;padding:5rem 1.5rem;gap:3rem}.feats{grid-template-columns:1fr 1fr}.svc{padding:5rem 1.5rem}.s-grid{grid-template-columns:1fr 1fr}footer{flex-direction:column;gap:1rem;text-align:center;padding:2rem 1.5rem}}
+</style>
+</head>
+<body>
+<nav>
+  <div class="logo">Cookes <span>Pet Supplies</span></div>
+  <ul class="nav-links"><li><a href="#about">About</a></li><li><a href="#svc">Products</a></li><li><a href="#contact">Visit</a></li></ul>
+  <a href="tel:441226734126" class="nav-btn">📞 Call Us</a>
+</nav>
+<section class="hero">
+  <div class="hero-main">
+    <div class="h-badge">🐾 Barnsley · Family Run · South Yorkshire</div>
+    <h1>COOKES<br>PET<br>SUPPLIES<br><span>Barnsley's Best Pet Shop</span></h1>
+    <p>4.7 stars. 495 reviews. A massive family-run pet store in Barnsley — dogs, cats, birds, reptiles, budgies and everything they need. Staff who genuinely love animals and go the extra mile every single time.</p>
+    <div class="hero-btns">
+      <a href="#svc" class="btn-o">🐾 See Products</a>
+      <a href="tel:441226734126" class="btn-gw">📞 01226 734126</a>
+    </div>
+  </div>
+  <div class="hero-side">
+    <div class="hs"><div class="hs-l">Google Rating</div><div class="hs-v"><strong>4.7 ⭐</strong> · 495 Reviews</div></div>
+    <div class="hs"><div class="hs-l">Location</div><div class="hs-v">Wakefield Rd, Barnsley S71 1NG</div></div>
+    <div class="hs"><div class="hs-l">7 Days</div><div class="hs-v">Open Mon–Sun</div></div>
+    <div class="hs hs-blue"><div class="hs-l">Mission</div><div class="hs-v">Animal Lovers, For Animal Lovers</div></div>
+  </div>
+</section>
+<div class="strip">
+  <div class="si">🐾 4.7 Stars · 495 Reviews</div>
+  <div class="si">🦮 Dogs Welcome In Store</div>
+  <div class="si">🐦 Birds, Reptiles, Small Animals</div>
+  <div class="si">💛 Family Run · Barnsley</div>
+</div>
+<section class="about" id="about">
+  <div>
+    <span class="sl">About Us</span>
+    <h2 class="sh">Run By <span>Animal Lovers</span></h2>
+    <p>Cookes Pet Supplies is a massive family-run pet store on the Wakefield Road in Barnsley. Stalls of food, toys, treats and accessories — plus live animals including budgies. Staff who go the extra mile and genuinely care about your pet.</p>
+    <div class="feats">
+      <div class="feat"><span class="feat-i">🐦</span><div class="feat-t">Live Animals</div><div class="feat-d">Birds, budgies & more</div></div>
+      <div class="feat"><span class="feat-i">🐾</span><div class="feat-t">Dogs Welcome</div><div class="feat-d">Always a warm welcome</div></div>
+      <div class="feat"><span class="feat-i">🦮</span><div class="feat-t">Expert Advice</div><div class="feat-d">Staff who know their stuff</div></div>
+      <div class="feat"><span class="feat-i">💛</span><div class="feat-t">Family Run</div><div class="feat-d">Since the beginning</div></div>
+    </div>
+  </div>
+  <div class="qcard">
+    <span class="qct">Google Review · 5 Stars</span>
+    <div class="qcs">★★★★★</div>
+    <p class="qqq">"This is a massive business and has many stalls. The pet store was wonderful — very helpful, pleasant and knowledgeable staff. I went home with a budgie with cage and everything. I can recommend this place to anyone!"</p>
+    <div class="qqa">— Google Review, Barnsley</div>
+  </div>
+</section>
+<section class="svc" id="svc">
+  <div class="s-head">
+    <span class="sl">What We Stock</span>
+    <h2 class="sh" style="text-align:center">Everything Your <span>Pet Needs</span></h2>
+  </div>
+  <div class="s-grid">
+    <div class="sg"><span class="sg-i">🦮</span><h3>Dogs & Cats</h3><p>Harnesses, food, toys, leads, beds and all daily essentials. The team helped a new puppy owner find the perfect harness fit.</p></div>
+    <div class="sg"><span class="sg-i">🐦</span><h3>Birds & Budgies</h3><p>Live birds, cages, food and accessories. Take home a new feathered friend — they make sure you have everything needed.</p></div>
+    <div class="sg"><span class="sg-i">🦎</span><h3>All Other Pets</h3><p>Reptiles, fish, small animals — food, toys, bedding and expert advice for every pet in your family.</p></div>
+  </div>
+</section>
+<section class="contact" id="contact">
+  <div>
+    <span class="sl" style="color:rgba(208,104,24,.7)">Find Us</span>
+    <h2>Visit Cookes in Barnsley</h2>
+    <p>On Wakefield Road in Barnsley. Open 7 days a week. Dogs always welcome. A huge store with everything your pet needs — come in and the team will help you find it.</p>
+    <div class="cl">
+      <div class="ci"><div class="ci-i">📍</div><div><div class="ci-l">Address</div><div class="ci-v">Wakefield Rd, Smithies, Barnsley S71 1NG</div></div></div>
+      <div class="ci"><div class="ci-i">📞</div><div><div class="ci-l">Phone</div><div class="ci-v">01226 734126</div></div></div>
+      <div class="ci"><div class="ci-i">📘</div><div><div class="ci-l">Facebook</div><div class="ci-v">cookespetsupplies</div></div></div>
+    </div>
+  </div>
+  <div>
+    <div class="hcard">
+      <h3>Opening Hours</h3>
+      <div class="hr"><span class="hd">Monday – Friday</span><span class="ht">10:00 AM – 7:00 PM</span></div>
+      <div class="hr"><span class="hd">Saturday</span><span class="ht">10:00 AM – 5:00 PM</span></div>
+      <div class="hr"><span class="hd">Sunday</span><span class="ht">10:00 AM – 4:00 PM</span></div>
+      <a href="tel:441226734126" class="cb">📞 Call 01226 734126</a>
+    </div>
+  </div>
+</section>
+<footer>
+  <div class="fl">Cookes <span>Pet Supplies</span></div>
+  <div class="fc">© 2025 Cookes Pet Supplies · Barnsley, South Yorkshire · All rights reserved.</div>
+  <div class="fls"><a href="#about">About</a><a href="#svc">Products</a><a href="#contact">Contact</a></div>
+</footer>
+</body>
+</html>
